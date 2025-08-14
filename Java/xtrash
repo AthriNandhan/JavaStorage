@@ -1,0 +1,119 @@
+/* 
+public static void refresh(String s) {
+        File f = new File(filepath);
+        if(!=f.exists) {
+            
+        } 
+} 
+public static void addsub(String sub) throws IOException {
+    //#
+    BufferedWriter fw =  new BufferedWriter(new FileWriter(filepath,true));
+    System.out.println("inside adding addsub function");
+    fw.append("#"+ sub);
+    fw.close();;
+}
+
+
+public static String getmarks(String x) throws IOException {
+    FileInputStream fin = new FileInputStream(filepath);
+    String outstr="";
+    int s1=-1,flag=0;
+    do {
+        s1 = fin.read();
+        if((char)s1=='$') {
+            do {
+                s1=fin.read();
+                outstr = outstr + (char)s1;
+            } while (s1!=' '&&s1!='\n');
+        }
+    } while(s1!=-1 && flag==0);
+    String output = outstr.substring(0,outstr.length()-1);
+    return output;
+        
+    }
+public static String getname(String x) throws IOException {
+    FileInputStream fin = new FileInputStream(filepath);
+    String outstr="";
+    int s1=-1,flag=0;
+    do {
+        s1 = fin.read();
+        if((char)s1=='!') {
+                                do {
+                                    s1=fin.read();
+                                    outstr = outstr + (char)s1;
+                                } while (s1!=' '&&s1!='\n');
+                            }
+                        } while(s1!=-1 && flag==0);
+                        String output = outstr.substring(0,outstr.length()-1);
+                        return output;
+                    }
+                    public static String getrollno(String x) throws IOException {
+                             FileInputStream fin = new FileInputStream(filepath);
+                        String outstr="";
+                        int s1=-1,flag=0;
+                        do {
+                            s1 = fin.read();
+                            if((char)s1=='@') {
+                                do {
+                                    s1=fin.read();
+                                    outstr = outstr + (char)s1;
+                                } while (s1!=' '&&s1!='\n');
+                            }
+                        } while(s1!=-1 && flag==0);
+                        String output = outstr.substring(0,outstr.length()-1);
+                        return output;
+                    }
+                    public static String getsubject(String x) throws IOException {
+                           FileInputStream fin = new FileInputStream(filepath);
+                        String outstr="";
+                        int s1=-1,flag=0;
+                        do {
+                            s1 = fin.read();
+                            if((char)s1=='#') {
+                                do {
+                                    s1=fin.read();
+                                    outstr = outstr + (char)s1;
+                                } while (s1!=' '&&s1!='\n');
+                            }
+                        } while(s1!=-1 && flag==0);
+                        String output = outstr.substring(0,outstr.length()-1);
+                        return output;
+                        
+                        public static void choosewritefun() throws IOException {
+        switch(writefun()) {
+            case 1 : writename();
+                    break;
+            case 2 : writerno();
+                    break;
+            case 3 : writemarks();
+                    break;
+            case 4 : return;
+            default:System.out.println("Invalid input");
+        }
+    }
+         public static int writefun() throws IOException {
+        System.out.println("The available write functions are");
+        System.out.println("1 : Add a Student name");
+        System.out.println("2 : Add a rollno");
+        System.out.println("3 : Add a Student's marks");
+        System.out.println("4 : Return");
+        System.out.println("0: Exit program");
+        int x = sc.nextInt();
+        return x;
+    }               
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        */
+                            
+                        

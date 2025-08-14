@@ -1,0 +1,49 @@
+refresh function that rereads the 
+  entire file after every append/delete 
+1 String containing the whole file
+3 String containing each of the sections
+3 indices containing highest index of each section.
+
+
+Log
+Refresh function has been implemented
+    this function includes
+    all 3 category indexes
+    all the strings
+    empty file situation handling
+    refreshing the globalfilestring
+globalthread is implemented
+it appends the new file with the needed format if its empty
+addname,add rollno add marks functions implemented
+
+boolean iszero is used to check if the reading has reached the index, and only then adding stuff to the globalstrings (names,rnos,marks);
+this is to avoid adding the headings (!Names! etc) to the string.
+
+!Names!
+
+Ashish
+@Rollno@
+
+#TotalMarks#
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

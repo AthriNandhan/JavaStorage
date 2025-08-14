@@ -1,0 +1,12 @@
+!Names!
+0 Akhil
+1 Shiva
+2 Vishnu
+@Rollno@
+0 77
+1 10
+2 11
+#TotalMarks#
+0 300
+1 298
+2 289

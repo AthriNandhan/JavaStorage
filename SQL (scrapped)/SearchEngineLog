@@ -1,0 +1,4 @@
+Aim is to make a python program that is able to find a given string from a file of 500 strings
+It does this by searching by the first letter and making a list from that
+Then it searches thru the list with the second letter and makes a list with that
+we keep doing this until we find the String we want or we output that the string is not there
